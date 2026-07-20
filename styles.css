@@ -767,7 +767,6 @@ a {
   background: var(--acid);
   font-family: "DM Mono", monospace;
   font-size: 22px;
-  transform: rotate(4deg);
 }
 
 .contact-section {
